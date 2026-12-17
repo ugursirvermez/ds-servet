@@ -9,7 +9,7 @@
       <array>
         <dict>
           <key>kind</key><string>software-package</string>
-          <key>url</key><string>https://github.com/ugursirvermez/ds-servet/releases/download/adhoc-1.0.0-4/DSServet.ipa</string>
+          <key>url</key><string>https://github.com/ugursirvermez/ds-servet/releases/download/adhoc-1.0.1-5/DSServet.ipa</string>
         </dict>
         <dict>
           <key>kind</key><string>display-image</string>
@@ -23,7 +23,7 @@
       <key>metadata</key>
       <dict>
         <key>bundle-identifier</key><string>com.ugursirvermez.dsservet</string>
-        <key>bundle-version</key><string>1.0.0</string>
+        <key>bundle-version</key><string>1.0.1</string>
         <key>kind</key><string>software</string>
         <key>title</key><string>DS Servet</string>
       </dict>
